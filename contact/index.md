@@ -44,8 +44,8 @@ Candidates should hold a PhD (or equivalent) in engineering (e.g., computer scie
 
 {%
   include figure.html
-  image="https://news.weill.cornell.edu/sites/default/files/styles/news_story_featured_image/public/story_featured_images/01_30_14brblobbylg.jpg?itok=MyLQzjAB&c=d126ce4356d335b9c6969088db23e8d2"
-  caption="Belfer Research Building"
+  image="https://www.gcomfort.com/wp-content/uploads/2022/03/575_lexington.jpg"
+  caption="Manhattan Midtown East"
 %}
 
 {% endcapture %}
