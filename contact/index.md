@@ -25,7 +25,7 @@ Candidates should hold a PhD (or equivalent) in engineering (e.g., computer scie
   include button.html
   type="address"
   tooltip="Belfer Research Building"
-  link="https://www.google.com/maps/place/Weill+Cornell+Medicine+-+Belfer+Research+Building/@40.7655886,-73.9561743,15z/data=!4m6!3m5!1s0x89c258c3d1890e85:0x9893f8c86968cc2!8m2!3d40.7655886!4d-73.9561743!16s%2Fg%2F11b6zmd_jn?entry=ttu"
+  link="https://news.weill.cornell.edu/sites/default/files/styles/news_story_featured_image/public/story_featured_images/575-fornewsroom.jpeg"
 %}
 
 {% include section.html %}
