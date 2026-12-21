@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Open Positions
 
-[**I'm currently not hiring until 2026 Fall, but unpaid research positions are available**]
+[**I'm currently not hiring, but unpaid research positions are available**]
 
 Please send a CV and a brief description of research interests to Dr. Qingyu Zhao regarding opennings (postdoc, PhD, graduate, or undergraudate research assistant).
 
